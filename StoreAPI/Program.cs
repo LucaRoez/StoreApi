@@ -1,9 +1,7 @@
-using Microsoft.Extensions.Configuration;
 using StoreAPI.Services.DDL;
 using StoreAPI.Services.DML;
 using StoreAPI.Services.Repository;
 using System.Data.SqlClient;
-using static StoreAPI.Services.Repository.DbContext;
 
 var builder = WebApplication.CreateBuilder(args);
 

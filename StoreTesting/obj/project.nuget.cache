@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "AMxKBg/hCZmEpO/4BpXNZLccyYff477eTiLE9YQpgnc11H5/4dO2ayeQcuUA7YjL35r4K/4CIEXkc5fz0Trqdw==",
+  "dgSpecHash": "ANPr7nUjt/cqmWwaSMqh1Qdqh3vXRC3a7ci3Gn3LKyO4pO4lIE2L8UcPDsxvvJrAV/RHLUJ8zt0iLjzH9c4Kuw==",
   "success": true,
   "projectFilePath": "C:\\Users\\lucae\\OneDrive\\Documents\\My Web Sites\\StoreApi\\StoreTesting\\StoreTesting.csproj",
   "expectedPackageFiles": [
@@ -112,7 +112,10 @@
     "C:\\Users\\lucae\\.nuget\\packages\\xunit.core\\2.4.1\\xunit.core.2.4.1.nupkg.sha512",
     "C:\\Users\\lucae\\.nuget\\packages\\xunit.extensibility.core\\2.4.1\\xunit.extensibility.core.2.4.1.nupkg.sha512",
     "C:\\Users\\lucae\\.nuget\\packages\\xunit.extensibility.execution\\2.4.1\\xunit.extensibility.execution.2.4.1.nupkg.sha512",
-    "C:\\Users\\lucae\\.nuget\\packages\\xunit.runner.visualstudio\\2.4.3\\xunit.runner.visualstudio.2.4.3.nupkg.sha512"
+    "C:\\Users\\lucae\\.nuget\\packages\\xunit.runner.visualstudio\\2.4.3\\xunit.runner.visualstudio.2.4.3.nupkg.sha512",
+    "C:\\Users\\lucae\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.27\\microsoft.windowsdesktop.app.ref.6.0.27.nupkg.sha512",
+    "C:\\Users\\lucae\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.27\\microsoft.netcore.app.ref.6.0.27.nupkg.sha512",
+    "C:\\Users\\lucae\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.27\\microsoft.aspnetcore.app.ref.6.0.27.nupkg.sha512"
   ],
   "logs": []
 }
